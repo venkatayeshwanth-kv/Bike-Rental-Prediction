@@ -1,0 +1,8 @@
+Streamlit deployment bundle
+
+Included files: app.py, requirements.txt, best_bike_rental_model.pkl
+
+Place all three files in the root of the GitHub repository used by Streamlit Cloud.
+In Streamlit Cloud Advanced settings, select Python 3.13 before deploying. The
+saved scikit-learn 1.6.1 artifact supports Python 3.9 through 3.13. If the
+existing app is already deployed with Python 3.14, redeploy it with Python 3.13.
